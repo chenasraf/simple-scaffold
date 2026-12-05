@@ -1,5 +1,6 @@
 // @ts-check
 /** @type {import('./dist').ScaffoldConfigFile} */
+// eslint-disable-next-line no-undef
 module.exports = () => {
   // console.log("Config:", conf)
   return {
